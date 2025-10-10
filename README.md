@@ -1,4 +1,4 @@
-# NTAG215 Reader (Example Android App)
+# NTAG215 Reader
 
 An example Android application for reading NTAG215 NFC tags, with support for password-protected tags.
 
@@ -7,4 +7,4 @@ An example Android application for reading NTAG215 NFC tags, with support for pa
 - Support for password-protected NTAG215 tags (authenticate and read when password is provided)
 
 ## Screenshots
-![App screenshot](screenshots/1.png)
+<img src="screenshots/1.png" width="300">
